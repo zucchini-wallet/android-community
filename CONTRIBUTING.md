@@ -1,6 +1,6 @@
 # Contributing to the Android client
 
-Start with [Wallet Dev](README.md) on an isolated emulator. Use the default community package, testnet and throwaway identities. Keep key material, exports, real addresses, signed messages, production responses, screenshots, provider logs and local configuration outside Git. Use [private reporting](SECURITY.md) for sensitive issues.
+Start with the [debug build](README.md#build-zucchini-wallet) on an isolated emulator. Use the isolated debug package, testnet and throwaway identities. Keep key material, exports, real addresses, signed messages, production responses, screenshots, provider logs and local configuration outside Git. Use [private reporting](SECURITY.md) for sensitive issues.
 
 1. Open a small change describing its effect on users, affected networks and compatibility with existing wallets. Use synthetic tests and explain any fixture changes. Retain upstream license notices.
 2. Review your staged diff locally, including generated files, binary resources and Git author information. Use a public or GitHub-provided no-reply author address. Run the [source and build checks](README.md#run-checks) on a private local commit before pushing. Never publish an original private history or raw scanner output.
@@ -9,7 +9,7 @@ Start with [Wallet Dev](README.md) on an isolated emulator. Use the default comm
 
 ## Emulator testing
 
-Create a fresh locked emulator with no personal accounts. Authenticate with its disposable credential when needed. Restrict every adb command to this serial. Confirm the installed packages are community builds. After following the README, run
+Create a fresh locked emulator with no personal accounts. Authenticate with its disposable credential when needed. Restrict every adb command to this serial. Confirm you selected the debug app and its test APK. After following the README, run
 
 ```sh
 adb -s "${ANDROID_SERIAL:?select a disposable emulator}" install app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk

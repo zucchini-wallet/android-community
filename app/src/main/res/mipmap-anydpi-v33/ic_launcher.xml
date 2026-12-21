@@ -3,6 +3,6 @@
     <background android:drawable="@color/ic_launcher_background" />
     <foreground android:drawable="@drawable/ic_launcher_foreground" />
     <monochrome>
-        <inset android:inset="22%" android:drawable="@drawable/zucchini_logo_mono" />
+        <inset android:drawable="@drawable/zucchini_logo_mono" android:inset="16.6667%" />
     </monochrome>
 </adaptive-icon>

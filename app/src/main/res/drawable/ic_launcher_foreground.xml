@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Place the unpadded brand export in the central 72 dp of the 108 dp adaptive layer. -->
 <inset xmlns:android="http://schemas.android.com/apk/res/android"
-    android:inset="22%"
-    android:drawable="@drawable/zucchini_logo" />
+    android:drawable="@drawable/zucchini_logo"
+    android:inset="16.6667%" />

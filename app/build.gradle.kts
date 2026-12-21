@@ -10,26 +10,20 @@ abstract class BuildWalletEngine : Exec() {
     abstract val jniLibs: DirectoryProperty
 }
 
-// Only a release built with the separately reviewed catalog can use the official
-// identifier. Neither the catalog nor any signing configuration belongs in Git.
-abstract class SupplyCatalog : DefaultTask() {
-    @get:InputFile @get:PathSensitive(PathSensitivity.NONE)
-    abstract val inventory: RegularFileProperty
-    @get:OutputDirectory abstract val resources: DirectoryProperty
-    @TaskAction fun writeCatalog() {
-        val bytes = inventory.get().asFile.readBytes()
-        val digest = MessageDigest.getInstance("SHA-256")
-            .digest(bytes).joinToString("") { "%02x".format(it) }
+// The client must agree with the gateway on chain, token, contract and precision.
+// Reject unreviewed replacements, including metadata fetched during a build.
+val catalogFile = layout.projectDirectory.file("src/main/res/raw/intents_assets_v1.json")
+val verifyAssetCatalog = tasks.register("verifyAssetCatalog") {
+    inputs.file(catalogFile)
+    doLast {
+        val digest = MessageDigest.getInstance("SHA-256").digest(catalogFile.asFile.readBytes())
+            .joinToString("") { "%02x".format(it) }
         check(digest == "d5e3f2bc0185cf6d6ea9c7624e143354f3502860c7393f9fb72e12030594c4fa") {
-            "Use the reviewed Android catalog. Live or modified token lists are not accepted."
+            "The bundled asset catalog must match the reviewed client and gateway policy."
         }
-        val output = resources.file("raw/intents_assets_v1.json").get().asFile
-        output.parentFile.mkdirs()
-        output.writeBytes(bytes)
     }
 }
-
-val productionCatalog = providers.gradleProperty("walletProductionCatalog")
+tasks.named("preBuild") { dependsOn(verifyAssetCatalog) }
 
 android {
     namespace = "xyz.zucchinifi.wallet"
@@ -37,19 +31,19 @@ android {
     ndkVersion = "30.0.16248370"
 
     defaultConfig {
-        applicationId = "xyz.zucchinifi.wallet.community"
-        manifestPlaceholders["oauthScheme"] = "zucchini.community"
+        applicationId = "xyz.zucchinifi.wallet"
+        manifestPlaceholders["oauthScheme"] = "zucchini"
         minSdk = 28
         targetSdk = 37
-        versionCode = 7
-        versionName = "0.2.1"
+        versionCode = 8
+        versionName = "0.2.2"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk {
             abiFilters += setOf("arm64-v8a", "x86_64")
         }
     }
 
-    // Debug always has an isolated application ID, even with the release property.
+    // Keep debug wallets and callbacks separate from the store release.
     // The in-app picker can select a language different from the device language.
     bundle.language.enableSplit = false
 
@@ -58,25 +52,13 @@ android {
     }
 
     buildTypes.named("debug") {
-        applicationIdSuffix = ".debug"
+        applicationIdSuffix = ".community.debug"
         manifestPlaceholders["oauthScheme"] = "zucchini.community.testing"
     }
 }
 
 val ndkDirectory = androidComponents.sdkComponents.ndkDirectory
 androidComponents.onVariants { variant ->
-    if (variant.buildType == "release" && productionCatalog.isPresent) {
-        variant.applicationId.set("xyz.zucchinifi.wallet")
-        variant.manifestPlaceholders.put("oauthScheme", "zucchini")
-        val file = rootProject.file(productionCatalog.get())
-        require(file.canonicalFile.toPath().let { !it.startsWith(rootProject.projectDir.canonicalFile.toPath()) }) {
-            "Keep the production catalog outside the source tree."
-        }
-        val supply = tasks.register<SupplyCatalog>("supplyReleaseCatalog") {
-            inventory.set(file)
-        }
-        variant.sources.res?.addGeneratedSourceDirectory(supply, SupplyCatalog::resources)
-    }
     val engine = rootProject.layout.projectDirectory.dir("native")
     val script = rootProject.layout.projectDirectory.file("scripts/build-wallet-engine.sh")
     val walletEnvironment = if (variant.buildType == "debug") "staging" else "production"

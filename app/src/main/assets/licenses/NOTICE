@@ -6,6 +6,10 @@ under Apache-2.0. See LICENSE. The included wallet libraries, upstream code,
 fonts or icons and test components retain the terms in their respective
 source files and license notices.
 
+The Zucchini mascot and icons may be redistributed with the unmodified
+official wallet source, its builds and their store listings. See BRANDING.md
+for the separate artwork and trademark policy.
+
 This distribution includes adaptations of Phosphor icons. See
 app/src/main/assets/licenses/phosphor-icons.txt for the license.
 Other third-party notices are in app/src/main/assets/licenses/THIRD_PARTY_NOTICES.txt.

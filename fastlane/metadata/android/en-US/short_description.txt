@@ -1,1 +1,1 @@
-Try Zcash payments, QR requests and shielding with a testnet-first wallet
+Send shielded Zcash, swap assets and pay across chains with your NEAR wallet

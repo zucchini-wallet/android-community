@@ -120,11 +120,7 @@ internal class GatewayClient(context: Context) {
     private val id = context.packageName
     private val debug = id == "xyz.zucchinifi.wallet.community.debug"
     private val official = id == "xyz.zucchinifi.wallet"
-    val callbackScheme = when {
-        official -> "zucchini"
-        debug -> "zucchini.community.testing"
-        else -> "zucchini.community"
-    }
+    val callbackScheme = if (official) "zucchini" else "zucchini.community.testing"
     private val host = if (official) "api.zucchinifi.xyz" else "staging.example.invalid"
     val origin get() = "https://$host/v1/"
     val nearCatalog by lazy { NearCatalog(context.resources.openRawResource(R.raw.intents_assets_v1).bufferedReader().use { it.readText() }) }
@@ -135,7 +131,7 @@ internal class GatewayClient(context: Context) {
     @Suppress("DEPRECATION")
     private val version = context.packageManager.getPackageInfo(id, 0).versionName ?: error("Missing app version")
     private val sessions = GatewayInstallationSessions(vault, "$id/$host")
-    init { require(debug || official || id == "xyz.zucchinifi.wallet.community") }
+    init { require(debug || official) }
 
     private fun credential(): String {
         val publicKey = installationPublicKey()

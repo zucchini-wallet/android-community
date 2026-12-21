@@ -1,21 +1,26 @@
-# Artwork in Wallet Dev
+# Android artwork
 
-This source build uses an independent launcher identity so testers can distinguish it from the store app. Its artwork is drawn directly in Android XML and uses the project's Apache-2.0 license. The resource names remain compatible with existing Compose screens.
+## Zucchini artwork
 
-## Launcher and in-app mark
+The official F-Droid edition uses the golden mascot and forest green background (`#111A14`) from Zucchini Wallet for Android 0.2.1. The [branding policy](../BRANDING.md) covers redistribution of the mascot, its monochrome silhouette, the launcher icons and the store icon.
 
-The launcher label is **Wallet Dev** in every locale. A pair of offset cards and code chevrons replaces the mascot. The resource names `zucchini_logo` and `zucchini_logo_mono` are retained for code compatibility.
+The paths below are relative to [`app/src/main/res/`](../app/src/main/res/).
 
-- `app/src/main/res/drawable/` contains the color mark, monochrome silhouette and foreground inset.
-- `mipmap-anydpi/ic_launcher.xml` replaces the five density-specific PNGs with one scalable fallback.
-- `mipmap-anydpi-v26/` defines the adaptive layers. The v33 variant adds a monochrome layer for themed icons.
-- `values/icon_colors.xml` supplies the launcher background. `values/strings.xml` defines the single non-translatable app label.
+| Resource | Where it appears |
+| --- | --- |
+| `values/strings.xml` | The launcher and wallet header use the label **Zucchini** in every language. |
+| `drawable-nodpi/zucchini_logo.png` | The wallet screens and adaptive launcher use the transparent 512 px mascot. |
+| `drawable/ic_launcher_foreground.xml`, `values/icon_colors.xml`, `mipmap-anydpi-v26/ic_launcher.xml` | The adaptive icon centers the mascot on the green background. |
+| `drawable-nodpi/zucchini_logo_mono.png`, `mipmap-anydpi-v33/ic_launcher.xml` | Android 13 and later can use the silhouette for themed icons. |
+| `mipmap-*/ic_launcher.png` | The mdpi through xxxhdpi folders contain 48, 72, 96, 144 and 192 px launcher icons. |
+
+The [512 px store icon](../fastlane/metadata/android/en-US/images/icon.png) matches the Google Play listing for **Zucchini Wallet**.
 
 ## Asset initials
 
-Six drawable resources use custom letter paths on rounded tiles. They require no font, downloaded artwork or third-party logo files.
+The F-Droid edition uses original letter tiles under Apache-2.0 in place of six third-party logos. The tiles use Android vector paths and need no font or network access. Asset IDs, network names and payment checks are independent of the artwork.
 
-| Asset | Tile | Resource |
+| Asset | Tile | Drawable |
 | --- | --- | --- |
 | Bitcoin | B | `btc_token` |
 | Ethereum | E | `eth_token` |
@@ -24,4 +29,6 @@ Six drawable resources use custom letter paths on rounded tiles. They require no
 | Zcash | Z | `zcash_token` |
 | NEAR | N | `near_token` |
 
-The initials are visual aids. The wallet continues to identify assets by their existing network and asset data. The artwork change leaves payment rules, wallet storage and protocol identifiers unchanged. The existing Phosphor interface icons retain their own MIT notice in `app/src/main/assets/licenses/phosphor-icons.txt`.
+## Interface icons
+
+The `drawable/ph_*.xml` files adapt Phosphor icons to Android vector drawables. They retain the original paths and use Android sizing and fill attributes. See the [Phosphor MIT notice](../app/src/main/assets/licenses/phosphor-icons.txt).

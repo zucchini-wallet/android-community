@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name" translatable="false">Wallet Dev</string>
+    <string name="app_name" translatable="false">Zucchini</string>
     <string name="welcome_title">Your Zcash. Your wallet.</string>
     <string name="welcome_body">A private home for your Zcash. Send, receive, and keep control of your keys.</string>
     <string name="backup_title">Your recovery phrase.</string>

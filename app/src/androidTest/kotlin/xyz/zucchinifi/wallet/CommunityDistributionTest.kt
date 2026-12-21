@@ -26,6 +26,20 @@ class CommunityDistributionTest {
         assertEquals("client_not_allowed", error.code)
     }
 
+    @Test fun bundledCatalogPinsTheReleaseAssets() {
+        val client = GatewayClient(context)
+        val assets = org.json.JSONObject(context.resources.openRawResource(R.raw.intents_assets_v1)
+            .bufferedReader().use { it.readText() }).objects("assets", 512)
+        assertEquals(183, assets.map { it.text("assetId") }.toSet().size)
+        for (row in assets) client.nearCatalog.checkAsset(row, row.text("assetId"))
+        val base = assets.single { it.text("blockchain") == "base" && it.text("symbol") == "USDC" }
+        assertEquals(6, base.getInt("decimals"))
+        val changed = org.json.JSONObject(base.toString()).put("decimals", 18)
+        assertThrows(IllegalStateException::class.java) {
+            client.nearCatalog.checkAsset(changed, base.text("assetId"))
+        }
+    }
+
     @Test fun bundledLicensesAreAvailableOffline() {
         for (file in listOf("NOTICE", "Apache-2.0.txt", "THIRD_PARTY_NOTICES.txt", "phosphor-icons.txt")) {
             context.assets.open("licenses/$file").use { input -> assertTrue(input.read() != -1) }

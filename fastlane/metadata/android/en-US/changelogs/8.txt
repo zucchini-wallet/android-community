@@ -1,0 +1,1 @@
+Zucchini Wallet now builds from public source with the official launcher, mainnet default and full asset catalog. Includes Zcash, Swap, the NEAR wallet, tipping and Peer marketplace access. Testnet is available in Settings.

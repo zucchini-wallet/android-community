@@ -1,9 +1,7 @@
-Wallet Dev is the community edition of Zucchini Wallet. It starts on Zcash testnet so you can try sending and receiving test coins without using real funds.
+Send and receive shielded ZEC, review transaction fees and move public Zcash into your shielded balance. Your wallet keys stay on your device. You can choose your own lightwalletd server without a Zucchini account.
 
-Create a separate test wallet and keep its recovery phrase offline. Scan payment requests, review the address and fee before approval, check transaction history and save contacts on your device. You can also move transparent funds into a shielded balance and choose a lightwallet server.
+Zucchini Wallet starts on mainnet. Switch to testnet in Settings. Bonsai and legacy transparent addresses expose transaction details publicly.
 
-The app stores keys on your device. Synchronization contacts an external server. Looking up a transparent address discloses it to that server.
+Use Swap, fund your NEAR wallet from shielded ZEC, make cross-chain payments and tip recipients through X or Zcash names. Buy opens the Peer marketplace for new purchases. These optional features use the Zucchini gateway and external providers. Availability, fees and regional restrictions vary.
 
-This development edition uses its own storage. It cannot open wallets saved by the Google Play edition. Buy, Swap, X and NEAR controls may appear, but the official gateway is disabled in this build.
-
-Use a new test wallet. Mainnet can be selected manually. Keep real recovery phrases and funds out of development builds.
+Use one store for updates. F-Droid and Play builds use the same app ID and different signing keys. Uninstalling erases local data. Verify your wallet backup and resolve pending orders before changing stores.
