@@ -1,0 +1,102 @@
+[workspace]
+exclude = ["shared/vendor/nu8/zakura-protocol"]
+members = [".", "shared", "shared/vendor/zucchini-wallet-core", "shared/vendor/zucchini-wallet-vault", "shared/vendor/zucchini-wallet-browser-db"]
+default-members = ["."]
+resolver = "2"
+
+# ZIP 280 Mainnet activation, upstream zakura-core/common#911. Pin every direct
+# and transitive user of the consensus schedule to the same protocol crate.
+[patch."https://github.com/zakura-core/common.git"]
+zakura-protocol = { path = "shared/vendor/nu8/zakura-protocol" }
+
+[workspace.package]
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/zucchini-wallet/wallet-core"
+rust-version = "1.97"
+version = "0.1.0-alpha.24"
+
+[workspace.lints.rust]
+missing_debug_implementations = "warn"
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+
+[workspace.dependencies]
+argon2 = { version = "=0.5.3", default-features = false, features = ["alloc", "zeroize"] }
+bip32 = { version = "=0.5.3", default-features = false, features = ["secp256k1", "std"] }
+bip39 = { version = "=2.2.2", default-features = false, features = ["std", "zeroize"] }
+ed25519-dalek = { version = "=2.2.0", default-features = false, features = ["zeroize"] }
+ed25519-dalek-bip32 = { version = "=0.3.0", default-features = false }
+chacha20poly1305 = { version = "=0.10.1", default-features = false, features = ["alloc"] }
+k256 = { version = "=0.13.4", default-features = false, features = ["ecdsa"] }
+js-sys = "=0.3.104"
+orchard = { version = "7.0.0-alpha.8", default-features = false, package = "zakura-orchard", git = "https://github.com/zakura-core/common.git", rev = "c5019da0691e9da47372cb8f94c1bde15d5b10f1", features = ["backend-halo2", "std"] }
+pczt = { package = "zakura-pczt", git = "https://github.com/zakura-core/wallet-libraries.git", rev = "03ec5e85f21878f7fd43977be93e6fcf0972119c", default-features = false, features = ["std", "orchard", "sapling", "transparent", "prover", "signer", "spend-finalizer", "tx-extractor"] }
+prost = "=0.14.4"
+rand_core = { version = "=0.6.4", features = ["getrandom"] }
+ripemd = "=0.1.3"
+rusqlite = { version = "=0.37.0", features = ["serialize", "bundled", "array"] }
+rustls = { version = "=0.23.49", default-features = false, features = ["ring", "std", "tls12"] }
+secp256k1 = { version = "=0.33.1", default-features = false, features = ["alloc"] }
+secrecy = "=0.8.0"
+sapling = { package = "zakura-sapling-crypto", version = "7.0.0-alpha.8", default-features = false, git = "https://github.com/zakura-core/common.git", rev = "c5019da0691e9da47372cb8f94c1bde15d5b10f1", features = ["std"] }
+sha2 = "=0.10.9"
+sha3 = "=0.10.8"
+solana-derivation-path = "=3.0.0"
+solana-address = { version = "=2.7.0", features = ["decode"] }
+solana-signature = { version = "=3.4.1", default-features = false, features = ["std"] }
+tempfile = "=3.23.0"
+thiserror = "=2.0.20"
+tokio = { version = "=1.53.4", features = ["macros", "rt-multi-thread", "time"] }
+wasm-bindgen = "=0.2.127"
+zeroize = "=1.9.0"
+zcash_client_backend = { package = "zakura-client-backend", git = "https://github.com/zakura-core/wallet-libraries.git", rev = "03ec5e85f21878f7fd43977be93e6fcf0972119c", default-features = false, features = ["orchard", "pczt"] }
+zcash_client_sqlite = { package = "zakura-client-sqlite", git = "https://github.com/zakura-core/wallet-libraries.git", rev = "03ec5e85f21878f7fd43977be93e6fcf0972119c", default-features = false, features = ["orchard", "serde", "transparent-inputs"] }
+zcash_address = { version = "7.0.0-alpha.8", default-features = false, package = "zakura-address", git = "https://github.com/zakura-core/common.git", rev = "c5019da0691e9da47372cb8f94c1bde15d5b10f1", features = ["std"] }
+zcash_keys = { version = "7.0.0-alpha.8", default-features = false, package = "zakura-keys", git = "https://github.com/zakura-core/common.git", rev = "c5019da0691e9da47372cb8f94c1bde15d5b10f1", features = ["std", "sapling", "orchard"] }
+zcash_note_encryption = { version = "7.0.0-alpha.8", package = "zakura-note-encryption", git = "https://github.com/zakura-core/common.git", rev = "c5019da0691e9da47372cb8f94c1bde15d5b10f1" }
+zcash_protocol = { version = "7.0.0-alpha.8", default-features = false, package = "zakura-protocol", git = "https://github.com/zakura-core/common.git", rev = "c5019da0691e9da47372cb8f94c1bde15d5b10f1" }
+zcash_primitives = { version = "7.0.0-alpha.8", default-features = false, package = "zakura-primitives", git = "https://github.com/zakura-core/common.git", rev = "c5019da0691e9da47372cb8f94c1bde15d5b10f1", features = ["std"] }
+zcash_proofs = { version = "7.0.0-alpha.8", default-features = false, package = "zakura-proofs", git = "https://github.com/zakura-core/common.git", rev = "c5019da0691e9da47372cb8f94c1bde15d5b10f1", features = ["bundled-prover", "multicore"] }
+zcash_script = { version = "0.0.4-alpha.8", default-features = false, package = "zakura-zcash-script", git = "https://github.com/zakura-core/common.git", rev = "c5019da0691e9da47372cb8f94c1bde15d5b10f1" }
+transparent = { package = "zakura-transparent", version = "7.0.0-alpha.8", default-features = false, git = "https://github.com/zakura-core/common.git", rev = "c5019da0691e9da47372cb8f94c1bde15d5b10f1", features = ["transparent-inputs"] }
+zip32 = "=0.2.1"
+zip321 = { version = "7.0.0-alpha.8", package = "zakura-zip321", git = "https://github.com/zakura-core/common.git", rev = "c5019da0691e9da47372cb8f94c1bde15d5b10f1" }
+
+[package]
+name = "zucchini-android"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[features]
+near-intents-testing-pilot = ["zucchini-native/near-intents-testing-pilot"]
+
+[dependencies]
+zucchini-native = { path = "shared" }
+zucchini-wallet-vault = { path = "shared/vendor/zucchini-wallet-vault" }
+bip39.workspace = true
+ed25519-dalek.workspace = true
+rand_core.workspace = true
+getrandom = "=0.2.17"
+jni = { version = "=0.21.1", default-features = false }
+zeroize.workspace = true
+
+[dev-dependencies]
+serde_json = "1"
+
+[profile.release]
+strip = true
+
+# Staging and production may be assembled concurrently. Keep their final JNI
+# binaries in distinct profiles so cargo-ndk never copies the other variant.
+[profile.android-production]
+inherits = "release"
+

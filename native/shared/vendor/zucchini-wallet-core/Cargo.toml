@@ -1,0 +1,19 @@
+[package]
+name = "zucchini-wallet-core"
+description = "Platform-neutral contracts for the Zucchini Zcash wallet engine"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+version.workspace = true
+
+[features]
+default = []
+native = []
+wasm = []
+
+[dependencies]
+zcash_protocol.workspace = true
+
+[lints]
+workspace = true

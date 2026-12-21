@@ -1,0 +1,12 @@
+Zucchini Wallet for Android
+Copyright 2026 CrabFish Labs LLC and the Zucchini contributors
+
+The original Android client code and in-house localizations are distributed
+under Apache-2.0. See LICENSE. The included wallet libraries, upstream code,
+fonts or icons and test components retain the terms in their respective
+source files and license notices.
+
+This distribution includes adaptations of Phosphor icons. See
+app/src/main/assets/licenses/phosphor-icons.txt for the license.
+Other third-party notices are in app/src/main/assets/licenses/THIRD_PARTY_NOTICES.txt.
+See the source directories for additional terms and modification records.

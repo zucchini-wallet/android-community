@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name" translatable="false">Wallet Dev</string>
+    <string name="welcome_title">Your Zcash. Your wallet.</string>
+    <string name="welcome_body">A private home for your Zcash. Send, receive, and keep control of your keys.</string>
+    <string name="backup_title">Your recovery phrase.</string>
+    <string name="backup_body">Write all 24 words in order. Keep them private and offline; avoid screenshots.</string>
+    <string name="reveal_recovery_words">Reveal recovery phrase</string>
+    <string name="verify_title">Check your backup.</string>
+    <string name="verify_body">Enter the two words from your written copy.</string>
+    <string name="restore_title">Restore wallet</string>
+    <string name="restore_body">Your words are checked on this device. They are never sent to Zucchini.</string>
+    <string name="recovery_phrase">Recovery phrase</string>
+    <string name="hide_words">Hide</string>
+    <string name="show_words">Show</string>
+    <string name="confirm_lock_title">Authenticate</string>
+    <string name="confirm_lock_body">Use device authentication to unlock it. You’ll still need your recovery phrase if you lose this device.</string>
+    <string name="wallet_locked">Wallet locked</string>
+    <string name="unlock_body">Your wallet is locked. Unlock with your device authentication to continue.</string>
+    <string name="creating_wallet">Creating…</string>
+    <string name="create_wallet">Create wallet</string>
+    <string name="restore_wallet">Restore wallet</string>
+    <string name="confirm_backup">I wrote down all 24 words</string>
+    <string name="back">Back</string>
+    <string name="saving_wallet">Saving…</string>
+    <string name="protect_wallet">Confirm</string>
+    <string name="checking_phrase">Checking…</string>
+    <string name="unlocking_wallet">Unlocking…</string>
+    <string name="unlock_wallet">Unlock wallet</string>
+    <string name="address_copied">Copied</string>
+    <string name="recovery_word_label">Word %1$d</string>
+    <string name="recovery_word_index" translatable="false">%1$d</string>
+    <string name="unlock_cancelled">Authentication cancelled.</string>
+    <string name="unlock_failed">This device could not open the wallet. Try unlocking again. If the device key is lost, restore your recovery phrase on a fresh install.</string>
+    <string name="save_failed">Android could not save the wallet. Keep your written backup and try again.</string>
+    <string name="clipboard_address_label">Zcash address</string>
+    <string name="screen_lock_required">Set a screen lock in Android Settings, then try again.</string>
+    <string name="open_security_settings">Open security settings</string>
+    <string name="security_settings_unavailable">Open Android Settings and set a screen lock to continue.</string>
+    <string name="generate_failed">Your recovery phrase could not be created. Try again.</string>
+    <string name="backup_mismatch">Check the word numbers against your written backup.</string>
+    <string name="invalid_phrase">Check your recovery phrase and try again.</string>
+    <string name="credential_title">Unlock wallet</string>
+    <string name="enable_biometric">Enable biometric unlock</string>
+    <string name="pin_description">Use your device PIN, pattern, or password.</string>
+    <string name="biometric_or_pin_description">Use your biometric or device screen lock.</string>
+    <string name="auth_retry">Android Keystore needs a fresh unlock. Try again using your device PIN, pattern, or password.</string>
+    <string name="wallet_already_saved">A wallet is saved on this device. Unlock it to continue.</string>
+    <string name="biometric_enable_failed">Could not enable biometric unlock. Lock and unlock the wallet, then try again.</string>
+    <string name="credential_unavailable">Device unlock is unavailable. Check your Android screen lock.</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="open_in_browser">Open in browser</string>
+    <string name="privacy_policy_unavailable">Couldn’t open the link. Visit %1$s in your browser.</string>
+</resources>

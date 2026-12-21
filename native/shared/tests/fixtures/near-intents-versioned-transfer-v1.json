@@ -1,0 +1,65 @@
+{
+  "fixtureVersion": 1,
+  "scope": "public-offline-versioned-nonce-compatibility-only",
+  "producer": "ethers 6.17.0; public BIP39 fixture; no real account or broadcast",
+  "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+  "passphrase": "",
+  "nowSeconds": 1792756800,
+  "metadata": {
+    "accountId": "0x9858effd232b4033e47d90003d41ec34ecaeda94",
+    "publicKey": "secp256k1:27aaJFXkXwgcWpaMGSQADYyftRYMXCrZgTuUyU8m6jYaJoVeXLhHjPsYQLitgDfqaKU8NoenbwFjn1Bd3afm52Md",
+    "publicKeyHex": "0x37b0bb7a8288d38ed49a524b5dc98cff3eb5ca824c9f9dc0dfdb3d9cd600f299a6179912b7451c09896c4098eca7ce6b2e58330672795e847c4d6af44e024230",
+    "derivationPath": "m/44'/60'/0'/0/0",
+    "standard": "erc191",
+    "network": "mainnet",
+    "verifierContract": "intents.near"
+  },
+  "cases": [
+    {
+      "name": "compact",
+      "request": {
+        "version": 1,
+        "requestId": "public-versioned-compact",
+        "standard": "erc191",
+        "payload": "{\"signer_id\":\"0x9858effd232b4033e47d90003d41ec34ecaeda94\",\"verifying_contract\":\"intents.near\",\"deadline\":\"2026-10-26T12:05:00.123456Z\",\"nonce\":\"Vij2xgAlKBKzAAJYPdMS4hgREhMUFRYXGBkaGxwdHh8=\",\"intents\":[{\"intent\":\"transfer\",\"receiver_id\":\"recipient.near\",\"tokens\":{\"nep141:usdc.near\":\"1000000\"}}]}",
+        "receiverId": "recipient.near",
+        "tokenId": "nep141:usdc.near",
+        "amount": "1000000",
+        "nonce": "Vij2xgAlKBKzAAJYPdMS4hgREhMUFRYXGBkaGxwdHh8=",
+        "deadline": "2026-10-26T12:05:00.123456Z",
+        "currentSalt": "252812b3"
+      },
+      "payloadHash": "0x66ab71bc3691e70dd9dcc259e265c681507ccef62bab00f16cbfb8669dc64439",
+      "intentHash": "7eqFSD7xHxCar7zrghQL8YJUtYjPtJbJ4PqL1sxzmon8",
+      "signatureHex": "0xec7b3d0febb3299c9c4857f4ddc3c41f392a79790a66aafda9cd0954e0d259480c57d1ae8a033276ebb4e7ecfd2035fb2096aea42b743cf84920df775f14b64f1b",
+      "signedData": {
+        "standard": "erc191",
+        "payload": "{\"signer_id\":\"0x9858effd232b4033e47d90003d41ec34ecaeda94\",\"verifying_contract\":\"intents.near\",\"deadline\":\"2026-10-26T12:05:00.123456Z\",\"nonce\":\"Vij2xgAlKBKzAAJYPdMS4hgREhMUFRYXGBkaGxwdHh8=\",\"intents\":[{\"intent\":\"transfer\",\"receiver_id\":\"recipient.near\",\"tokens\":{\"nep141:usdc.near\":\"1000000\"}}]}",
+        "signature": "secp256k1:MsNeiw7kGpBgbZxZVSCaJ14q6RmamhJjfEKwfvbuGXppmTaE9egW8xtJ2CSo4gHbCR7LoenBnTG8KpXqKVKzncUHm"
+      }
+    },
+    {
+      "name": "formatted",
+      "request": {
+        "version": 1,
+        "requestId": "public-versioned-formatted",
+        "standard": "erc191",
+        "payload": "{\n  \"signer_id\": \"0x9858effd232b4033e47d90003d41ec34ecaeda94\",\n  \"verifying_contract\": \"intents.near\",\n  \"deadline\": \"2026-10-26T12:05:00.123456Z\",\n  \"nonce\": \"Vij2xgAlKBKzAAJYPdMS4hgSExQVFhcYGRobHB0eHyA=\",\n  \"intents\": [\n    {\n      \"intent\": \"transfer\",\n      \"receiver_id\": \"recipient.near\",\n      \"tokens\": {\n        \"nep141:usdc.near\": \"1000000\"\n      }\n    }\n  ]\n}",
+        "receiverId": "recipient.near",
+        "tokenId": "nep141:usdc.near",
+        "amount": "1000000",
+        "nonce": "Vij2xgAlKBKzAAJYPdMS4hgSExQVFhcYGRobHB0eHyA=",
+        "deadline": "2026-10-26T12:05:00.123456Z",
+        "currentSalt": "252812b3"
+      },
+      "payloadHash": "0x875f1ea1384d16d7e8444ccd319880dcbab48868b5d09b4e77f785f87617e182",
+      "intentHash": "6tqaCKQe2xpsQRtRLxgo18mUZ35qRxummkwnuhZ8ig94",
+      "signatureHex": "0x0dd39a5f2b250b651660bd3fd5b95164e4bfde84358a40d99fc50bf2705c8aab7d812e9e15eee010594bcd8224f055ed8133225ab6b2aa6070d478e5c39a76561c",
+      "signedData": {
+        "standard": "erc191",
+        "payload": "{\n  \"signer_id\": \"0x9858effd232b4033e47d90003d41ec34ecaeda94\",\n  \"verifying_contract\": \"intents.near\",\n  \"deadline\": \"2026-10-26T12:05:00.123456Z\",\n  \"nonce\": \"Vij2xgAlKBKzAAJYPdMS4hgSExQVFhcYGRobHB0eHyA=\",\n  \"intents\": [\n    {\n      \"intent\": \"transfer\",\n      \"receiver_id\": \"recipient.near\",\n      \"tokens\": {\n        \"nep141:usdc.near\": \"1000000\"\n      }\n    }\n  ]\n}",
+        "signature": "secp256k1:2DmYZJTJJTqJdnFn5jdwmbWLVockRkQNqPmj1HtAiwSkV3u6fHvZq4tB6WT8LSTKPG7pUnEHWV5PCCwJJ86DAtKWY"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "fixtureVersion": 1,
+  "scope": "public-old-binary-cipher-compatibility-only",
+  "producer": "actual existing alpha33 WASM encryptNearIntentsStateV2",
+  "oldWasmSha256": "c894b177c9527318687b0ef39d132171c99b89713681b3aaab7a9a00aa313131",
+  "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+  "passphrase": "",
+  "plaintext": "{\"schema\":\"zucchini.near-intents-journal/v2\",\"accountId\":\"0xeb95a1a6de9a8921efa9233056c4b400957bda39\",\"recovery\":\"preserve old public operations\"}",
+  "nonceHex": "434343434343434343434343",
+  "envelopeBase64": "WlVDSU5UMDICAQAAAAAAovCQjNDO4T9yimhdrSitbotu3lmSGvj4N89V+7z3fxVKlMKbeHGsxSQW36pZRgiluENDQ0NDQ0NDQ0NDQ5Hm2NFMG2va1H8xl2ZZmXjkqkL3eyV1J5EE2lUnxicCywB1myI1FGw2UZyuQVU/73NP57Z5WLdnE33+tY9EoyMRG5AHWTBA5pgITq6ShmtZz+ksbSUpx1esbEI0y7IkxhVjzhxFJASAqklc68xsDHhd8Qo6/DNH/Cp8lVze+mRwCG/dWS6YN2OFWr4G97mUgifYF/pEl6f0g6H4df2Nd55x6g=="
+}

@@ -1,0 +1,34 @@
+{
+  "mainnet": {
+    "address": "u1vu0zkreyef83369fn3dr94zkg2djqlcgtghxf2jmdcdmxp2z4l70dlh6yfdf5v33cteezva2c528syqtmu7uxgzss6fumh3tzjumnqh45z3yewkqplrfdz4f68aahg8x35yknyf7vjh4wy5sn4cc8edkxlef2p4q8ez6e0xuzrmr4rzff54m5t5whyzdgfg2cujtjdjlx2zqu46h7ty",
+    "base": "0x9858effd232b4033e47d90003d41ec34ecaeda94",
+    "birthday": 3450000,
+    "incomingViewingKey": "uivk1wjr996ha3dgwe5vdvkeccz4um7dhcfauxqnqsu2x6w8xjk0cw5580s7y2dzydmk246yj3nlj5vzu8ww8aczlhwwvftcut2txnsd5ssa4g3e3fttx2tsjrjm6le6s88qqrzqyd07hy6s22xuhpc7l4af8d43nshqmk4yq7d5vsc7rjq0ldj8l4jyf4czyhtdxkrjmayrgcywuzmsmllvtr0tv3j0zxgh8jfrackq5ky4hahymkuh5t7mu7rhucxvfqas5lmt5et6ht3c54rxv9h9z3s9xkjn2mpul4huxqalm0dl2m6m09hamlfqzas3t7m78gak3s3hngyqgd739e3077w956p",
+    "metadata": {
+      "app:buy-orders-v1": "{\"orders\":[{\"id\":\"old-buy\",\"status\":\"payment_pending\"}]}",
+      "app:swap-orders-v1": "{\"orders\":[{\"id\":\"old-swap\",\"status\":\"pending_deposit\"}]}",
+      "app:x-binding-v1": "{\"id\":\"0000000000000000000\",\"handle\":\"fixture-account\"}",
+      "birthday": "3450000",
+      "transparent_enabled": "true"
+    },
+    "sapling": "zs188wzupg00tqs3y5reyjc758c6vhl8qm2kg4k43mcp533ytrdkwpy8xjdk3zqtek0ng0cv7f0nta",
+    "solana": "HAgk14JpMQLgt6rVgv7cBQFJWFto5Dqxi472uT3DKpqk",
+    "transparent": "t1XVXWCvpMgBvUaed4XDqWtgQgJSu1Ghz7F"
+  },
+  "testnet": {
+    "address": "utest159hstd8zs5leyp7y0s8rmxtqa4cnxuch8q9h7a43rqzuwmvf6vwahh6txh893d32uwylf2wldftzhu9v5l0xrjx44ug5h5m40e4cjjjwjxsee3neqcxl05ke0t7xkad0qllskv7nt75ynxrzh8n76ypfqeult2dd8qhyz7ypz53f0ahjc4rnpmmm0dlqv35hc65tqy8053ztz6ll9al",
+    "base": "0x9858effd232b4033e47d90003d41ec34ecaeda94",
+    "birthday": 4140000,
+    "incomingViewingKey": "uivktest13jrvqgzycy4rzv6j7rzeqxj9m50cqyhfeskd793unrkh0q0h3cl7pmz9t4vukllhdhrhs63ej9820w586spnhrzucmskzea0pa6k63j7nyh9crghjh5pxsaw3jfftn72js8xg2x5pgge5zerpqq4ah5rx4s4gmwvqnanma24zqf2m05a0cd9u38j28pcy2gypuy4helq3jynx8n9qg7mpd8atnmgtht8c3ntf6p37kjvp7rvyjxwk0v4fdqvczxvwwj2lwpynhxdd8rq2e509jgsa462sg9fhzctffjynu4vgjpuzl9wrkmh9e9lsxg97edzaszepxzhpaeqalguanufxmf635",
+    "metadata": {
+      "app:buy-orders-v1": "{\"orders\":[{\"id\":\"old-buy\",\"status\":\"payment_pending\"}]}",
+      "app:swap-orders-v1": "{\"orders\":[{\"id\":\"old-swap\",\"status\":\"pending_deposit\"}]}",
+      "app:x-binding-v1": "{\"id\":\"0000000000000000000\",\"handle\":\"fixture-account\"}",
+      "birthday": "4140000",
+      "transparent_enabled": "true"
+    },
+    "sapling": "ztestsapling1j9s20dpe62kr0jhfvnqua3j8wv873ccy7u3l3fuwgvc8l4yy0dqpnaknkp3g0uaj0jynj2sv7sv",
+    "solana": "HAgk14JpMQLgt6rVgv7cBQFJWFto5Dqxi472uT3DKpqk",
+    "transparent": "tmF1xjfhsSzhy55dmhorzTnKjtHhZmPKzts"
+  }
+}

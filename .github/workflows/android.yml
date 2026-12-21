@@ -1,0 +1,67 @@
+name: Android
+
+on:
+  pull_request:
+  push:
+    branches: [main, staging]
+
+permissions:
+  contents: read
+
+jobs:
+  wallet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Check tracked files and history without logging matches
+        run: |
+          set -euo pipefail
+          scanner="$(mktemp -d)"
+          curl -fsSL --retry 3 https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz -o "$scanner/archive"
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  $scanner/archive" | sha256sum -c -
+          tar -xzf "$scanner/archive" -C "$scanner" gitleaks
+          PATH="$scanner:$PATH" python3 scripts/check-source.py
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          java-version: '17'
+          distribution: temurin
+      - uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c # v5
+        with:
+          cache-disabled: true
+      - name: Install Android and Rust toolchains
+        run: |
+          sdkmanager "platforms;android-37.0" "build-tools;36.0.0" "ndk;30.0.16248370" "system-images;android-36;google_apis;x86_64"
+          cd native
+          rustup show active-toolchain
+          cargo install --locked --version 4.1.2 cargo-ndk
+      - name: Check wallet derivation and build APKs
+        run: |
+          python3 native/shared/scripts/verify-nu7-vendor.py
+          (cd native && cargo test --release --locked --workspace --lib --tests)
+          (cd native && cargo test --release --locked --workspace --lib --tests --features near-intents-testing-pilot)
+          ./gradlew :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug :app:testDebugUnitTest
+      - name: Run device tests
+        run: |
+          sudo chmod a+rw /dev/kvm
+          echo no | avdmanager create avd --name pixel --package "system-images;android-36;google_apis;x86_64"
+          "$ANDROID_HOME/emulator/emulator" -avd pixel -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot >/tmp/wallet-emulator.log 2>&1 &
+          emulator_pid=$!
+          trap 'kill "$emulator_pid" || true' EXIT
+          timeout 120 adb wait-for-device
+          timeout 300 bash -c 'until adb shell getprop sys.boot_completed | grep -q 1; do sleep 2; done'
+          # Exercise auth-bound keys on this job's disposable emulator.
+          adb -e install -r app/build/outputs/apk/debug/app-debug.apk
+          adb -e install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+          wallet_test_pin="$(shuf -i 100000-999999 -n 1)"
+          echo "::add-mask::$wallet_test_pin"
+          adb -e shell locksettings set-pin "$wallet_test_pin" >/dev/null
+          adb -e shell locksettings verify --old "$wallet_test_pin" >/dev/null
+          results="$RUNNER_TEMP/wallet-instrumentation.txt"
+          timeout 300 adb -e shell am instrument -w -r -e notAnnotation xyz.zucchinifi.wallet.LiveGatewayTest xyz.zucchinifi.wallet.community.debug.test/androidx.test.runner.AndroidJUnitRunner >"$results" 2>&1
+          grep -Eq '^OK \([1-9][0-9]* tests?\)' "$results"
+          if grep -q '^INSTRUMENTATION_STATUS_CODE: -' "$results"; then exit 1; fi
+

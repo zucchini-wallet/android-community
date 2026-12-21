@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "assetId": "nep141:zec.omft.near",
+      "blockchain": "zec",
+      "contractAddress": null,
+      "decimals": 8,
+      "symbol": "ZEC"
+    }
+  ]
+}

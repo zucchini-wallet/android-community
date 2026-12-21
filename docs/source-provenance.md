@@ -1,0 +1,14 @@
+# Relationship to Android 0.2.1
+
+This independent source history starts from the Zucchini Wallet Android 0.2.1 (7) source. It is a modified source edition for review and development. It does not reproduce the signed Play download. No installed wallet or historical account has been migrated by this export.
+
+## Public source changes
+
+- **Brand and language.** The Android implementation and seven in-house or AI-assisted language resources prepared for Zucchini use Apache-2.0. Original third-party and shared-library terms remain in place. See [artwork](artwork.md), [branding](../BRANDING.md) and the offline notices in Settings.
+- **Builds.** New community installs use a separate package, testnet by default, isolated callback schemes and a disabled gateway. The original staging origin was replaced by a reserved, non-routable example in Kotlin, Rust and test data. The identity v1 and v2 ownership examples were regenerated offline using public test material. The complete provider catalog stays outside the public tree. See [build boundaries](architecture.md#release-inputs).
+- **Build privacy.** The Android build remaps local Rust source paths and checks both generated wallet libraries for local build directories. Leave global Rust flags unset. Keep compiler logs private. Inspect all archive entries before distributing a binary.
+- **Wallet tests.** The empty mainnet and testnet legacy snapshots were recaptured with the original pre-NU7 engine and original lockfile. The synthetic X binding uses 19 zero digits. Each capture has a distinct test-only nonce. Network, account, birthday, generation, addresses and remaining expected metadata are preserved. The funded testnet snapshot and pending transaction are unchanged. Do not recapture migration tests with a newer wallet.
+- **Settlement examples.** The two Buy examples use a historical 600-second window starting at Unix time 1700000000. Independent ethers 6.15.0 code using the public test identity regenerated commitments and signatures offline. The NEAR examples are [synthetic](synthetic-fixtures.md). The Android production verifier passes the existing manager pin to a private helper. Tests exercise a fixture key separately and explicitly require the production entry point to reject it.
+- **Dependencies.** The Cargo manifests and lockfile include maintenance updates to ctutils, form_urlencoded, inout, pin-project-lite, rustls, serde, serde_core, serde_derive, serde_json, tokio and url. Verify locked versions and review upstream advisories before deploying any build. Test changes to storage or signing libraries against the original migration fixtures. CI pins actions and checks source disclosures.
+
+All sample recovery words and test secrets are public. Never use them for funds, staging accounts or production deployments. Run the [checks](../README.md#run-checks) before distributing changes.

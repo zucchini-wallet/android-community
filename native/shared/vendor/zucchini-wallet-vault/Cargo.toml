@@ -1,0 +1,52 @@
+[package]
+name = "zucchini-wallet-vault"
+description = "Zeroizing recovery-seed vault and chain-specific software signers for Zucchini"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+version.workspace = true
+
+[dependencies]
+argon2.workspace = true
+base64 = "=0.22.1"
+bip32.workspace = true
+bip39.workspace = true
+bs58 = "=0.5.1"
+chrono = { version = "=0.4.45", default-features = false, features = ["std"] }
+chacha20poly1305.workspace = true
+ed25519-dalek.workspace = true
+ed25519-dalek-bip32.workspace = true
+k256.workspace = true
+orchard.workspace = true
+pczt.workspace = true
+prost.workspace = true
+ripemd.workspace = true
+sapling.workspace = true
+secp256k1.workspace = true
+secrecy.workspace = true
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
+sha2.workspace = true
+sha3.workspace = true
+solana-address.workspace = true
+solana-derivation-path.workspace = true
+solana-signature.workspace = true
+thiserror.workspace = true
+zeroize.workspace = true
+zcash_address.workspace = true
+zcash_client_backend.workspace = true
+zcash_keys.workspace = true
+zcash_protocol.workspace = true
+zcash_primitives.workspace = true
+zcash_proofs.workspace = true
+zakura-pq-keys = { git = "https://github.com/zakura-core/wallet-libraries.git", rev = "03ec5e85f21878f7fd43977be93e6fcf0972119c" }
+hex = "0.4.3"
+zip32.workspace = true
+zucchini-wallet-core = { path = "../zucchini-wallet-core" }
+
+[dev-dependencies]
+zcash_client_backend = { workspace = true, features = ["test-dependencies"] }
+
+[lints]
+workspace = true

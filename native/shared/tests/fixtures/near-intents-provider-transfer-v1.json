@@ -1,0 +1,29 @@
+{
+  "fixtureVersion": 1,
+  "scope": "Public offline fixture only. Synthetic data, expired deadlines and test-only credentials.",
+  "producer": "ethers 6.17.0 using the public v1 compatibility test vector",
+  "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+  "passphrase": "",
+  "nowSeconds": 1700000000,
+  "request": {
+    "version": 1,
+    "requestId": "synthetic-transfer-01",
+    "standard": "erc191",
+    "payload": "{\"verifying_contract\":\"intents.near\",\"signer_id\":\"0x9858effd232b4033e47d90003d41ec34ecaeda94\",\"deadline\":\"2023-11-17T22:23:20.123Z\",\"nonce\":\"Vij2xgCqu8zdwEQ1pEeJmBdDQ0NDQ0NDQ0NDQ0NDQ0M=\",\"intents\":[{\"intent\":\"transfer\",\"receiver_id\":\"4444444444444444444444444444444444444444444444444444444444444444\",\"tokens\":{\"nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near\":\"10000000\"}}]}",
+    "receiverId": "4444444444444444444444444444444444444444444444444444444444444444",
+    "tokenId": "nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near",
+    "amount": "10000000",
+    "nonce": "Vij2xgCqu8zdwEQ1pEeJmBdDQ0NDQ0NDQ0NDQ0NDQ0M=",
+    "deadline": "2023-11-17T22:23:20.123Z",
+    "currentSalt": "aabbccdd"
+  },
+  "payloadHash": "0xd4b251773b1683dd67801cb0538fc6132a12165403d4df4fd785536913d34264",
+  "intentHash": "3bb3eKriDdnnXtkQJBPzCKBaqTehyUYPnAxzwcFnpmvv",
+  "signatureHex": "0x582172628fe4af94170fe9c139e0db3232ac843dbabe841cbc4f9dd136a5384c0281396eea40d94de7333adc7690fb63f61a5f90557048520c3a85eccc57f66a1b",
+  "signedData": {
+    "standard": "erc191",
+    "payload": "{\"verifying_contract\":\"intents.near\",\"signer_id\":\"0x9858effd232b4033e47d90003d41ec34ecaeda94\",\"deadline\":\"2023-11-17T22:23:20.123Z\",\"nonce\":\"Vij2xgCqu8zdwEQ1pEeJmBdDQ0NDQ0NDQ0NDQ0NDQ0M=\",\"intents\":[{\"intent\":\"transfer\",\"receiver_id\":\"4444444444444444444444444444444444444444444444444444444444444444\",\"tokens\":{\"nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near\":\"10000000\"}}]}",
+    "signature": "secp256k1:8n5PGak2RvhGUCEebEsu2sxoQd7vkyKEDdTCG2AE16k9m7Hq2dwUozj5qVKCpQdAEZVJ5Pz66ei68ndbC6enkvFUK"
+  },
+  "recoveredAddress": "0x9858effd232b4033e47d90003d41ec34ecaeda94"
+}

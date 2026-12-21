@@ -1,0 +1,36 @@
+{
+  "schema": "zucchini.near-intents-ownership-fixture/v1",
+  "note": "Public BIP39 and RFC8032 test vectors only. Offline ethers 6.17.0; not a payment or live operation.",
+  "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+  "passphrase": "",
+  "derivationPath": "m/44'/60'/0'/0/0",
+  "nowSeconds": 1792756800,
+  "challenge": {
+    "version": 1,
+    "purpose": "prepare_intents_payment",
+    "gatewayOrigin": "https://staging.example.invalid",
+    "installationPublicKey": "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo",
+    "operationId": "18f5205e-f438-4f50-b7df-c995340a3800",
+    "accountId": "0x9858effd232b4033e47d90003d41ec34ecaeda94",
+    "requestHash": "9494949494949494949494949494949494949494949494949494949494949494",
+    "issuedAtEpochSeconds": 1792756800,
+    "expiresAtEpochSeconds": 1792757100
+  },
+  "message": "Zucchini Intents account ownership v1\n{\"version\":1,\"purpose\":\"prepare_intents_payment\",\"gatewayOrigin\":\"https://staging.example.invalid\",\"installationPublicKey\":\"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\",\"operationId\":\"18f5205e-f438-4f50-b7df-c995340a3800\",\"accountId\":\"0x9858effd232b4033e47d90003d41ec34ecaeda94\",\"requestHash\":\"9494949494949494949494949494949494949494949494949494949494949494\",\"issuedAtEpochSeconds\":1792756800,\"expiresAtEpochSeconds\":1792757100}",
+  "messageHash": "0x81a6020fcd85f21726498ffeaa0448ccbce4d60be0176c439fd37015542bf48d",
+  "proof": {
+    "challenge": {
+      "version": 1,
+      "purpose": "prepare_intents_payment",
+      "gatewayOrigin": "https://staging.example.invalid",
+      "installationPublicKey": "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo",
+      "operationId": "18f5205e-f438-4f50-b7df-c995340a3800",
+      "accountId": "0x9858effd232b4033e47d90003d41ec34ecaeda94",
+      "requestHash": "9494949494949494949494949494949494949494949494949494949494949494",
+      "issuedAtEpochSeconds": 1792756800,
+      "expiresAtEpochSeconds": 1792757100
+    },
+    "signature": "0xf24f1aa0ce0fa9bd4c525f1a6a2f7a9aadd315a196610783b8f17926d8a5fa275ae72d7efd123a202eb7ae0367bbc9030f85485d8b705165cba7fee78f76a4981c"
+  },
+  "recoveredAddress": "0x9858effd232b4033e47d90003d41ec34ecaeda94"
+}

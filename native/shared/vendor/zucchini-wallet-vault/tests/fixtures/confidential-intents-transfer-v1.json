@@ -1,0 +1,30 @@
+{
+  "fixtureVersion": 1,
+  "scope": "Public offline fixture only. Synthetic data, expired deadlines and test-only credentials.",
+  "warning": "The production quote manager must reject this fixture.",
+  "nowSeconds": 1700000000,
+  "publicAccountId": "0xeb95a1a6de9a8921efa9233056c4b400957bda39",
+  "publicKey": "secp256k1:NrGjXe4dHYbMxG8wySzM7DuTefbypvRbRwxruLnBT7ZZ39FCoe6q9mU3nEPVBDfVsA2uZb5DZzDjTbzFSSj3wEc",
+  "ownershipHashInput": "{\"version\":1,\"ledger\":\"confidential\",\"identityVersion\":2,\"request\":{\"version\":1,\"operationId\":\"67676767-1234-4678-9123-121212121212\",\"kind\":\"pay\",\"mode\":\"execution\",\"accountId\":\"0xeb95a1a6de9a8921efa9233056c4b400957bda39\",\"publicKey\":\"secp256k1:NrGjXe4dHYbMxG8wySzM7DuTefbypvRbRwxruLnBT7ZZ39FCoe6q9mU3nEPVBDfVsA2uZb5DZzDjTbzFSSj3wEc\",\"originAssetId\":\"nep141:zec.omft.near\",\"destinationAssetId\":\"nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near\",\"amountAtomic\":\"10000000\",\"recipientAddress\":\"0xeb95a1a6de9a8921efa9233056c4b400957bda39\",\"refundAddress\":\"0xeb95a1a6de9a8921efa9233056c4b400957bda39\",\"slippageBps\":100}}",
+  "request": {
+    "version": 1,
+    "identityVersion": 2,
+    "ledger": "confidential",
+    "requestId": "67676767-1234-4678-9123-121212121212",
+    "requestHash": "8d86832e0dd7d26c135a842f342a11b5bd5010840db9332cecdd10fb2873e2a3",
+    "standard": "erc191",
+    "payload": "{\"verifying_contract\":\"intents.far\",\"signer_id\":\"0xeb95a1a6de9a8921efa9233056c4b400957bda39\",\"deadline\":\"2023-11-17T22:23:20.000Z\",\"nonce\":\"Vij2xgDhEPMXAHDgnEeJmBc1NTU1NTU1NTU1NTU1NTU=\",\"intents\":[{\"intent\":\"transfer\",\"receiver_id\":\"3333333333333333333333333333333333333333333333333333333333333333\",\"tokens\":{\"imt:51e8f94d77b5e90dc9852ca6113771e11e8382ce69473a75e313e41665de7cbe:nep141:zec.omft.near\":\"10000000\"}}]}",
+    "providerSignedQuoteJson": "{\"amount\":\"10000000\",\"amountIn\":\"10000000\",\"amountOut\":\"9700000\",\"deadline\":\"2023-11-17T22:23:20.000Z\",\"depositAddress\":\"3333333333333333333333333333333333333333333333333333333333333333\",\"depositType\":\"CONFIDENTIAL_INTENTS\",\"destinationAsset\":\"nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near\",\"dry\":false,\"minAmountIn\":\"10000000\",\"minAmountOut\":\"9603000\",\"originAsset\":\"nep141:zec.omft.near\",\"recipient\":\"0xeb95a1a6de9a8921efa9233056c4b400957bda39\",\"recipientType\":\"DESTINATION_CHAIN\",\"refundTo\":\"0xeb95a1a6de9a8921efa9233056c4b400957bda39\",\"refundType\":\"CONFIDENTIAL_INTENTS\",\"slippageTolerance\":100,\"swapType\":\"EXACT_INPUT\",\"timeWhenInactive\":\"2023-11-17T22:23:20.000Z\",\"timestamp\":\"2023-11-14T22:13:20.000Z\"}",
+    "providerSignature": "ed25519:3neuzbCLiAm5PkbvZvUvuSFyBzwmrafGBd4r7HGvYHckBsfABJd5FLXRx6NtygVYJ7tQ7CfmMnSrDxKqxyL2azQw",
+    "paymentDeadline": "2023-11-14T22:23:20.000Z",
+    "destinationAssetId": "nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near",
+    "recipientAddress": "0xeb95a1a6de9a8921efa9233056c4b400957bda39",
+    "amount": "10000000",
+    "minimumAmountOut": "9603000",
+    "slippageBps": 100
+  },
+  "expected": {
+    "payloadHash": "0x3b1c61d18e7a92baa6470b3bbf945ff44a965dac2c62521dc546ded10d1428e6",
+    "quoteHash": "0x5c59ef8e49daf610435cf0ceb2d2cbfbb6a4d2db06ccf3dea86bac24e876bd6d"
+  }
+}

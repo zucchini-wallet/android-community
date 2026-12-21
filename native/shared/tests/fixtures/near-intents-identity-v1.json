@@ -1,0 +1,90 @@
+{
+  "fixtureVersion": 1,
+  "scope": "public-offline-compatibility-only",
+  "producer": "ethers 6.17.0 HDNodeWallet.fromPhrase and signMessage; independent of wallet-core",
+  "sources": [
+    "https://github.com/trezor/python-mnemonic/blob/master/vectors.json",
+    "https://docs.near-intents.org/integration/verifier-contract/account-abstraction",
+    "https://docs.near-intents.org/integration/verifier-contract/signing-intents"
+  ],
+  "derivationPath": "m/44'/60'/0'/0/0",
+  "ownershipMessage": "Zucchini NEAR Intents identity fixture v1 — offline ownership check only; not a payment or intent.",
+  "cases": [
+    {
+      "id": "bip39-zero-12-empty-passphrase",
+      "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+      "passphrase": "",
+      "identity": {
+        "version": 1,
+        "network": "mainnet",
+        "verifierContract": "intents.near",
+        "accountId": "0x9858effd232b4033e47d90003d41ec34ecaeda94",
+        "signer": {
+          "chain": "base",
+          "accountIndex": 0,
+          "derivationPath": "m/44'/60'/0'/0/0",
+          "address": "0x9858effd232b4033e47d90003d41ec34ecaeda94",
+          "standard": "erc191"
+        }
+      },
+      "ownershipSignature": "0x83f4361cd502f1a152a66c2e6d8d97b2d093e50e72487bb6c774b176f51a1cac343c429c75be10badd2edd70a944782ffeb10ebd457d008dc1094f6557c2ae241b"
+    },
+    {
+      "id": "bip39-zero-12-trezor-passphrase",
+      "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+      "passphrase": "TREZOR",
+      "identity": {
+        "version": 1,
+        "network": "mainnet",
+        "verifierContract": "intents.near",
+        "accountId": "0x9c32f71d4db8fb9e1a58b0a80df79935e7256fa6",
+        "signer": {
+          "chain": "base",
+          "accountIndex": 0,
+          "derivationPath": "m/44'/60'/0'/0/0",
+          "address": "0x9c32f71d4db8fb9e1a58b0a80df79935e7256fa6",
+          "standard": "erc191"
+        }
+      },
+      "ownershipSignature": "0x3727b8408d3015fbde4269deb5a463e0ac2b9acb95a96a4c476ef339991370137df3bc06ab962d0ce988ce0ec61a4824d5b55c96d98d7d2f8f80fe7f22c16adf1b"
+    },
+    {
+      "id": "bip39-zero-24-empty-passphrase",
+      "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art",
+      "passphrase": "",
+      "identity": {
+        "version": 1,
+        "network": "mainnet",
+        "verifierContract": "intents.near",
+        "accountId": "0xf278cf59f82edcf871d630f28ecc8056f25c1cdb",
+        "signer": {
+          "chain": "base",
+          "accountIndex": 0,
+          "derivationPath": "m/44'/60'/0'/0/0",
+          "address": "0xf278cf59f82edcf871d630f28ecc8056f25c1cdb",
+          "standard": "erc191"
+        }
+      },
+      "ownershipSignature": "0xb1dea5c58107af0c5813bbb0f96b59347e596546fcd9e54abea441a37f3bd73d2412c3fee90425a1a687a2f0a76b47c238def94727a1a2f6486380667d081cf81b"
+    },
+    {
+      "id": "bip39-zero-24-trezor-passphrase",
+      "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art",
+      "passphrase": "TREZOR",
+      "identity": {
+        "version": 1,
+        "network": "mainnet",
+        "verifierContract": "intents.near",
+        "accountId": "0x2b5d7a0e9d3ec34d629d07c6bde5c41fb613c655",
+        "signer": {
+          "chain": "base",
+          "accountIndex": 0,
+          "derivationPath": "m/44'/60'/0'/0/0",
+          "address": "0x2b5d7a0e9d3ec34d629d07c6bde5c41fb613c655",
+          "standard": "erc191"
+        }
+      },
+      "ownershipSignature": "0xfdf2e112ca04ab8f666d9b6bac0d7ec1e53a3c848cf761bf1644c7af56a8efc932ae5538ab779c97b89cc6f35e76324ca534ffd88d5e0984c24b30de815ec0c61c"
+    }
+  ]
+}

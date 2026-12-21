@@ -1,0 +1,42 @@
+[
+  {
+    "file": "app/src/androidTest/assets/merchant-protocol.json",
+    "rule": "jwt",
+    "sha256": "36f127f58ceb0147a3dc9e1c8345f18c287fc3f38f9be25299413a5472fd3e61"
+  },
+  {
+    "file": "app/src/androidTest/assets/merchant-protocol.json",
+    "rule": "jwt",
+    "sha256": "8df2717d75005411b0e7d9edb07ce9b7db6ee2155a57bf0a476c1225abaad3cb"
+  },
+  {
+    "file": "app/src/main/kotlin/xyz/zucchinifi/wallet/GatewayOperations.kt",
+    "rule": "generic-api-key",
+    "sha256": "db0aedd0d7c9e1ac1517f15dddd4248f88bdc6e561536f29b5c21159e0970d6e"
+  },
+  {
+    "file": "native/shared/tests/fixtures/mainnet-buy-settlement.json",
+    "rule": "generic-api-key",
+    "sha256": "fa7ee989f300480f2d187735d494d029ca9ac381e65bc6386c7f71436a0a3b96"
+  },
+  {
+    "file": "native/shared/tests/fixtures/native-alpha24/identities.json",
+    "rule": "generic-api-key",
+    "sha256": "2cd4ce271b428c6ddece4fd9c3050455fb3dd1c539cbc68d0c9df95d78f34fc6"
+  },
+  {
+    "file": "native/shared/tests/fixtures/sepolia-settlement.json",
+    "rule": "generic-api-key",
+    "sha256": "1888ff388937f6eed0830de8eb8cbe18d90f1b5e3473f762699e8808f13241ad"
+  },
+  {
+    "file": "native/shared/vendor/nu7/backend-provenance.json",
+    "rule": "coinbase-access-token",
+    "sha256": "a3765c6d6738656e3fe22b1960456b86e7381229a676839a3d9d13400e168b0c"
+  },
+  {
+    "file": "native/shared/vendor/nu7/backend-provenance.json",
+    "rule": "generic-api-key",
+    "sha256": "e6f54c03da0d367925212152711db6168ad5444a3e0d2af98bb53b4f80e8bb36"
+  }
+]

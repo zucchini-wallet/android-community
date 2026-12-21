@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Negative space keeps the chevrons visible when Android tints the icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp" android:height="64dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,20 L10,18 Q10,14 15,13 L44,7 Q50,6 51,12 L52,15 L17,15 Q12,15 10,20 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M13,19 H51 Q60,19 60,28 V46 Q60,55 51,55 H13 Q4,55 4,46 V28 Q4,19 13,19 Z M25,26 L29,30 L21,37 L29,44 L25,48 L13,37 Z M39,26 L35,30 L43,37 L35,44 L39,48 L51,37 Z" />
+</vector>

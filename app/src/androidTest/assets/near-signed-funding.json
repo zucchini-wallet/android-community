@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "ledger": "confidential",
+  "identityVersion": 2,
+  "operationId": "87878787-5678-4234-9123-343434343434",
+  "accountId": "0xeb95a1a6de9a8921efa9233056c4b400957bda39",
+  "kind": "fund",
+  "mode": "execution",
+  "state": "AWAITING_DEPOSIT",
+  "request": {
+    "version": 1,
+    "operationId": "87878787-5678-4234-9123-343434343434",
+    "kind": "fund",
+    "mode": "execution",
+    "accountId": "0xeb95a1a6de9a8921efa9233056c4b400957bda39",
+    "publicKey": "secp256k1:NrGjXe4dHYbMxG8wySzM7DuTefbypvRbRwxruLnBT7ZZ39FCoe6q9mU3nEPVBDfVsA2uZb5DZzDjTbzFSSj3wEc",
+    "originAssetId": "nep141:zec.omft.near",
+    "destinationAssetId": "nep141:zec.omft.near",
+    "amountAtomic": "10000000",
+    "recipientAddress": "0xeb95a1a6de9a8921efa9233056c4b400957bda39",
+    "refundAddress": "0xeb95a1a6de9a8921efa9233056c4b400957bda39",
+    "slippageBps": 100,
+    "identityVersion": 2,
+    "ledger": "confidential"
+  },
+  "quote": {
+    "originAsset": {
+      "assetId": "nep141:zec.omft.near",
+      "blockchain": "zec",
+      "contractAddress": null,
+      "decimals": 8,
+      "symbol": "ZEC"
+    },
+    "destinationAsset": {
+      "assetId": "nep141:zec.omft.near",
+      "blockchain": "zec",
+      "contractAddress": null,
+      "decimals": 8,
+      "symbol": "ZEC"
+    },
+    "amountInAtomic": "10000000",
+    "amountOutAtomic": "9700000",
+    "minimumAmountOutAtomic": "9603000",
+    "depositAddress": "nonpayable.example.invalid",
+    "depositMemo": null,
+    "deadline": "2023-11-17T22:23:20.000Z",
+    "paymentDeadline": "2023-11-14T22:23:20.000Z",
+    "estimatedSeconds": 15,
+    "appFeeBps": null,
+    "providerQuoteId": "91919191-4321-4876-9123-565656565656",
+    "providerSignedQuoteJson": "{\"amount\":\"10000000\",\"amountIn\":\"10000000\",\"amountOut\":\"9700000\",\"deadline\":\"2023-11-17T22:23:20.000Z\",\"depositAddress\":\"nonpayable.example.invalid\",\"depositType\":\"ORIGIN_CHAIN\",\"destinationAsset\":\"nep141:zec.omft.near\",\"dry\":false,\"minAmountIn\":\"10000000\",\"minAmountOut\":\"9603000\",\"originAsset\":\"nep141:zec.omft.near\",\"recipient\":\"0xeb95a1a6de9a8921efa9233056c4b400957bda39\",\"recipientType\":\"CONFIDENTIAL_INTENTS\",\"refundTo\":\"0xeb95a1a6de9a8921efa9233056c4b400957bda39\",\"refundType\":\"CONFIDENTIAL_INTENTS\",\"slippageTolerance\":100,\"swapType\":\"EXACT_INPUT\",\"timeWhenInactive\":\"2023-11-17T22:23:20.000Z\",\"timestamp\":\"2023-11-14T22:13:20.000Z\"}",
+    "providerSignature": "ed25519:XQHehkBLPaETyeXoWGUiPYJos5UkuUNQwCryA4L9dRKTg29xWDNYykmbcrUopN9Ns3fNjTdAU8ufGzL7NR9KmZ4",
+    "providerFeeBps": 0
+  },
+  "authorization": null,
+  "evidence": {
+    "intentHash": null,
+    "nearTransactionHash": null,
+    "destinationTransactionHashes": [],
+    "refundTransactionHashes": [],
+    "providerStatus": null,
+    "safeToRetry": false,
+    "fundingTransactionHash": null,
+    "confirmation": null
+  },
+  "createdAtEpochSeconds": 1700000000,
+  "updatedAtEpochSeconds": 1700000000
+}

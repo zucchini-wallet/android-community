@@ -1,0 +1,154 @@
+{
+  "fixtureVersion": 2,
+  "scope": "public-offline-compatibility-only",
+  "producer": "ethers 6.17.0 independent BIP32 derivation and ERC191 signing; public BIP39 fixtures only; never fund",
+  "derivationPath": "m/44'/397'/0'/0/0",
+  "derivationScheme": "bip32-secp256k1-near-intents-v2",
+  "cases": [
+    {
+      "id": "bip39-zero-12-empty-passphrase",
+      "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+      "passphrase": "",
+      "metadata": {
+        "version": 2,
+        "chain": "near-intents",
+        "accountIndex": 0,
+        "derivationScheme": "bip32-secp256k1-near-intents-v2",
+        "accountId": "0xeb95a1a6de9a8921efa9233056c4b400957bda39",
+        "publicKey": "secp256k1:NrGjXe4dHYbMxG8wySzM7DuTefbypvRbRwxruLnBT7ZZ39FCoe6q9mU3nEPVBDfVsA2uZb5DZzDjTbzFSSj3wEc",
+        "publicKeyHex": "0x12d799538f2cb6890069336411c527d5519eafe3d7db39767a2a1c10240e898d85348688c7da03eac0e366b56d38bff91b3a7a71a7a52d9635753c82162d127d",
+        "derivationPath": "m/44'/397'/0'/0/0",
+        "standard": "erc191",
+        "network": "mainnet",
+        "verifierContract": "intents.near"
+      },
+      "legacyAccountId": "0x9858effd232b4033e47d90003d41ec34ecaeda94"
+    },
+    {
+      "id": "bip39-zero-12-trezor-passphrase",
+      "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
+      "passphrase": "TREZOR",
+      "metadata": {
+        "version": 2,
+        "chain": "near-intents",
+        "accountIndex": 0,
+        "derivationScheme": "bip32-secp256k1-near-intents-v2",
+        "accountId": "0x7066cd2d97b28bfd30fdb2283c6ac7368ea57f25",
+        "publicKey": "secp256k1:54R3GVA8kyt6UgmSo8fTJV7n4Wz4czETMgLHesxFQWZ2swTu4F3jQjniHwRZteY1YevPPBqoRbLsFFsmjWJwKrNm",
+        "publicKeyHex": "0xcb033337ad8211af1adcfce488542ff25562963e10da2056a1bc67f8a21185b953d84f9d8403bd23bf2bf00493ea899e0929fb75afd1e4711b15fa718b72a6e2",
+        "derivationPath": "m/44'/397'/0'/0/0",
+        "standard": "erc191",
+        "network": "mainnet",
+        "verifierContract": "intents.near"
+      },
+      "legacyAccountId": "0x9c32f71d4db8fb9e1a58b0a80df79935e7256fa6"
+    },
+    {
+      "id": "bip39-zero-24-empty-passphrase",
+      "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art",
+      "passphrase": "",
+      "metadata": {
+        "version": 2,
+        "chain": "near-intents",
+        "accountIndex": 0,
+        "derivationScheme": "bip32-secp256k1-near-intents-v2",
+        "accountId": "0x2559330dc649e952fecd51252765aa85c4293be8",
+        "publicKey": "secp256k1:4Lqb151xcUMyeGMFose4aWZd2my9W7z74EGBrkyY7Ksg3GmuecxtZqgn8YgkHWr56ciUcbpAoyLhDvFa8eSHu79d",
+        "publicKeyHex": "0xa7288452755532eeeaff3ecbfd9a9a7e682822cae6c1ac0e0a1f4ad5198ff53c67945cccbd1cc44aac07a85c4ef97fc95aeb130a5eb54f2e5ae98dbe9994004c",
+        "derivationPath": "m/44'/397'/0'/0/0",
+        "standard": "erc191",
+        "network": "mainnet",
+        "verifierContract": "intents.near"
+      },
+      "legacyAccountId": "0xf278cf59f82edcf871d630f28ecc8056f25c1cdb"
+    },
+    {
+      "id": "bip39-zero-24-trezor-passphrase",
+      "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art",
+      "passphrase": "TREZOR",
+      "metadata": {
+        "version": 2,
+        "chain": "near-intents",
+        "accountIndex": 0,
+        "derivationScheme": "bip32-secp256k1-near-intents-v2",
+        "accountId": "0x6b0459b7364ce5e30a4cc5442a2ff2cc1ac9b2b6",
+        "publicKey": "secp256k1:3msnMFGXWaZKHrgdM3SP84wT6LXqMQEQSEDWjG3TLAF3r4uqcyJc3JvdDmG2UCgUriGKzUe43o48qzazGY5XQ6Eh",
+        "publicKeyHex": "0x8abba3bfe6b26a51d861d30b5233940288eecdf885e78532e1ecb59fd545342b7efd8071835df1b678f7654281113188896afc1a7ce44eb3c76c1594667ae306",
+        "derivationPath": "m/44'/397'/0'/0/0",
+        "standard": "erc191",
+        "network": "mainnet",
+        "verifierContract": "intents.near"
+      },
+      "legacyAccountId": "0x2b5d7a0e9d3ec34d629d07c6bde5c41fb613c655"
+    }
+  ],
+  "transfer": {
+    "nowSeconds": 1792756800,
+    "request": {
+      "version": 1,
+      "requestId": "public-fixture-compact",
+      "standard": "erc191",
+      "payload": "{\"signer_id\":\"0xeb95a1a6de9a8921efa9233056c4b400957bda39\",\"verifying_contract\":\"intents.near\",\"deadline\":\"2026-10-23T12:05:00.123456Z\",\"nonce\":\"JSgSsxESExQVFhcYGRobHB0eHyAhIiMkJSYnKCkqKyw=\",\"intents\":[{\"intent\":\"transfer\",\"receiver_id\":\"recipient.near\",\"tokens\":{\"nep141:usdc.near\":\"1000000\"}}]}",
+      "receiverId": "recipient.near",
+      "tokenId": "nep141:usdc.near",
+      "amount": "1000000",
+      "nonce": "JSgSsxESExQVFhcYGRobHB0eHyAhIiMkJSYnKCkqKyw=",
+      "deadline": "2026-10-23T12:05:00.123456Z",
+      "currentSalt": "252812b3"
+    },
+    "intentHash": "B5fdc3McA6VrRxmRz55r5n3P5aZjiw2tSrAjP3h6VQ1m",
+    "payloadHash": "0xb1d2e6ca263284d5188f1315e3099a4030d729a91952701956927c30de97684a",
+    "signedData": {
+      "standard": "erc191",
+      "payload": "{\"signer_id\":\"0xeb95a1a6de9a8921efa9233056c4b400957bda39\",\"verifying_contract\":\"intents.near\",\"deadline\":\"2026-10-23T12:05:00.123456Z\",\"nonce\":\"JSgSsxESExQVFhcYGRobHB0eHyAhIiMkJSYnKCkqKyw=\",\"intents\":[{\"intent\":\"transfer\",\"receiver_id\":\"recipient.near\",\"tokens\":{\"nep141:usdc.near\":\"1000000\"}}]}",
+      "signature": "secp256k1:65uEEnTri8BNot8zkc18B7qzbXJwevZp1CqiNGZFjU35BKnGLdfVLbApzd1WvtTjgCokzosmh8ZdooQUfazDaFy3n"
+    }
+  },
+  "ownership": {
+    "nowSeconds": 1792756800,
+    "challenge": {
+      "version": 1,
+      "purpose": "prepare_intents_payment",
+      "gatewayOrigin": "https://staging.example.invalid",
+      "installationPublicKey": "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo",
+      "operationId": "18f5205e-f438-4f50-b7df-c995340a3800",
+      "accountId": "0xeb95a1a6de9a8921efa9233056c4b400957bda39",
+      "requestHash": "9494949494949494949494949494949494949494949494949494949494949494",
+      "issuedAtEpochSeconds": 1792756800,
+      "expiresAtEpochSeconds": 1792757100
+    },
+    "message": "Zucchini Intents account ownership v1\n{\"version\":1,\"purpose\":\"prepare_intents_payment\",\"gatewayOrigin\":\"https://staging.example.invalid\",\"installationPublicKey\":\"11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo\",\"operationId\":\"18f5205e-f438-4f50-b7df-c995340a3800\",\"accountId\":\"0xeb95a1a6de9a8921efa9233056c4b400957bda39\",\"requestHash\":\"9494949494949494949494949494949494949494949494949494949494949494\",\"issuedAtEpochSeconds\":1792756800,\"expiresAtEpochSeconds\":1792757100}",
+    "messageHash": "0x432f1d1416927872d925cf18be17cc4165ea76723ee7a74da0d312ab6a20dd14",
+    "proof": {
+      "challenge": {
+        "version": 1,
+        "purpose": "prepare_intents_payment",
+        "gatewayOrigin": "https://staging.example.invalid",
+        "installationPublicKey": "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo",
+        "operationId": "18f5205e-f438-4f50-b7df-c995340a3800",
+        "accountId": "0xeb95a1a6de9a8921efa9233056c4b400957bda39",
+        "requestHash": "9494949494949494949494949494949494949494949494949494949494949494",
+        "issuedAtEpochSeconds": 1792756800,
+        "expiresAtEpochSeconds": 1792757100
+      },
+      "signature": "0x135dee0656cd7081711d21612efa39a486ec033876af732930c703aba677278124c8281b37ab2f6fc61fe386e44312be626bcd39b09b7a35467d30a582d8bd8a1b"
+    }
+  },
+  "session": {
+    "nowSeconds": 1792756800,
+    "currentSalt": "e110f317",
+    "randomBytesHex": "01020304050607",
+    "signedData": {
+      "standard": "erc191",
+      "payload": "{\"signer_id\":\"0xeb95a1a6de9a8921efa9233056c4b400957bda39\",\"verifying_contract\":\"intents.near\",\"deadline\":\"2026-10-23T12:05:00.000Z\",\"nonce\":\"Vij2xgDhEPMXADgPghUn4RgAgKqozybhGAECAwQFBgc=\",\"intents\":[]}",
+      "signature": "secp256k1:GxAcFoTsGzctNrZwozDXggcirVd6KwQsG6643m3jaLXwEA9tvXX8QGQSazo8HVYDbt843juvge7hKsf94yZ2Demxs"
+    },
+    "intentHash": "Gb5YjmD2PWt1dCS95eQ727mcfRqhXsCMQipceGgWhTvw"
+  },
+  "legacyJournal": {
+    "producer": "Actual unchanged local alpha32 WASM artifact; public fixture seed and fixed nonce only",
+    "nonceHex": "424242424242424242424242",
+    "plaintext": "{\"schema\":\"zucchini.near-intents-journal/v1\",\"accountId\":\"0x9858effd232b4033e47d90003d41ec34ecaeda94\",\"records\":[{\"status\":\"RECOVERY_REQUIRED\",\"signedData\":\"PUBLIC OFFLINE SENTINEL - retain exact original bytes\"}]}",
+    "envelopeBase64": "WlVDSU5UMDEBAQAAAAAA5gCJe2OpS9keRaa9W8we1MhqyjcOPDEPdwNM5Ir1JDVGzASk/7EjOmibt0x+2/FIP0JCQkJCQkJCQkJCQh0d1zdsk8dHQbk4/0sicFICyDWmVEnNAQCavZq6YzynxHxu6QOlq9C4Vd4BQvOhLTwdLgrn7pzZFMVzonuXSnrPsnML5Hy4WBEqeIOwcuXYrNqE8/5ztQXBt+cztMLzORo7DevyABLMJZmllBkuxLcP30roV8TMnX/hBZhir3AZX04PmwdKtwh+A3GGud+bB3TQnQJYHQ1Sj6t0Wn8M6N3ccomZUkPkyq2Dwj49pNKZF6JEerwslBlXlXjvgbKDYft5RPmLa6WnSqK3woMtR/EBuQSe4xkBzCGzk490qjvIgF67De1v"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "sourceCommit": "7568a6ab5390e00309288fcf29faa606944042ec",
+  "engineApiVersion": "0.1.0-alpha.24",
+  "captureBeforeNu7": true,
+  "protocolVersion": "0.10.5",
+  "cryptoStack": "Zakura 1.2.0 / wallet rc5",
+  "schemaId": "zucchini-native/1;zakura-client-sqlite/0.1.0-rc5;rusqlite/0.37.0",
+  "sourceCargoLockSha256": "3c43f88bb4fb3a4f250c60bf0e241decf18864ebe4f672c6b3d18f949d23752e",
+  "files": {
+    "identities.json": "3c7b0f9c850420eb309b35e088d553460c1b0eda67ef0aea1149776918efa780",
+    "mainnet.zdb": "6adaf96436dad5d0906734647392637860a57319b8190d5e07f6c575308b613a",
+    "testnet-funded.zdb": "7e0658c2af93c853de3f6c0a8d3552a8c0a9d961ddf15b821ede28f9e703e8a0",
+    "testnet-pending.tx": "42c9886ad411ad7727e30fc46a5d3188d00bd4cc0f35c2f5e04c86bf1caa84c1",
+    "testnet-pending.txid": "14aa99297b6a554975610666056c157c73ba0cf8c6ed53191dd590ca0c42ca31",
+    "testnet.zdb": "436309ba013d2b9c66e4cb3cfb1794e505789c337b33155d83895dc2b799c816"
+  },
+  "fundedFixture": "Synthetic Orchard funds and a signed, proved, unbroadcast Ironwood transaction; no real wallet data.",
+  "sourcePreparation": {
+    "recaptured": [
+      "mainnet.zdb",
+      "testnet.zdb",
+      "identities.json"
+    ],
+    "reason": "Synthetic X identifier and new fixture-only nonces. The old wallet engine, generation, networks and derived accounts are unchanged. The funded snapshot and pending transaction are unchanged.",
+    "captureProgram": "examples/capture_legacy_fixtures.rs",
+    "captureProgramSha256": "5088ee962475cdbb1929e110351333b27a5c010a70c1d99988c40c7d45500a1e"
+  }
+}

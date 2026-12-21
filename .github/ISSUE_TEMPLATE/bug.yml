@@ -1,0 +1,27 @@
+name: Android bug
+description: Report a reproducible issue with disposable data.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Public issue. Never paste recovery words, keys, logs, addresses, payment IDs, screenshots or personal details. Follow SECURITY.md for security issues.
+  - type: input
+    id: versions
+    attributes:
+      label: App and Android versions
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps with a fresh, empty test wallet
+      description: Include expected and observed results. Leave out real wallet and account details.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Data check
+      options:
+        - label: I removed sensitive information and checked that this is safe for a public issue.
+          required: true
