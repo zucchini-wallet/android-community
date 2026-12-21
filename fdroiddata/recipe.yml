@@ -1,0 +1,46 @@
+AntiFeatures:
+  NonFreeNet:
+    en-US: Optional Swap, NEAR, Buy and tipping features use the Zucchini gateway
+      and external services including X and Peer.
+  NonFreeAssets:
+    en-US: The Zucchini mascot and app icons have separate redistribution terms for
+      the unmodified wallet and its listing.
+Categories:
+  - Wallet
+License: Apache-2.0
+AuthorName: CrabFish Labs LLC and the Zucchini contributors
+SourceCode: https://github.com/zucchini-wallet/android-community
+IssueTracker: https://github.com/zucchini-wallet/android-community/issues
+
+AutoName: Zucchini
+
+RepoType: git
+Repo: https://github.com/zucchini-wallet/android-community.git
+
+Builds:
+  - versionName: 0.2.2
+    versionCode: 8
+    commit: a105187302cd12cced823bad56aec8988e089973
+    subdir: app
+    sudo:
+      - apt-get update
+      - apt-get install -y build-essential rustup
+    gradle:
+      - yes
+    build:
+      - cd ../native
+      - rustup show active-toolchain
+      - cargo install --locked --version 4.1.2 cargo-ndk
+    ndk: 30.0.16248370
+
+MaintainerNotes: |-
+  The default release uses the Play application ID and the production gateway.
+  F-Droid signing is requested. Cross-store updates require matching signatures.
+  See BRANDING.md for permission to redistribute the wallet and its artwork.
+  Gradle compiles both Android ABIs from source using native/rust-toolchain.toml.
+  Users can choose their HTTPS lightwalletd server in Settings.
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[0-9]+\.[0-9]+\.[0-9]+$
+CurrentVersion: 0.2.2
+CurrentVersionCode: 8
