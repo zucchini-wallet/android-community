@@ -1,0 +1,1 @@
+Try Zcash payments, QR requests and shielding with a testnet-first wallet

@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Private security reporting
-    url: https://github.com/zucchini-wallet/android/blob/main/SECURITY.md
+    url: https://github.com/zucchini-wallet/android-community/security/advisories/new
     about: Keep security issues and sensitive information out of public discussions.

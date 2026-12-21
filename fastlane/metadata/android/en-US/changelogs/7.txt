@@ -1,0 +1,1 @@
+First community release based on Zucchini Wallet 0.2.1. Includes testnet-first setup, separate wallet storage, Zcash transaction review and offline license notices. The official gateway is disabled in this edition.
